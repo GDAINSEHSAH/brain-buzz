@@ -96,7 +96,10 @@ button:hover {
   font-size: 16px;
   font-weight: 500;
   transition: all 0.3s ease;
+  display: block;     /* ✅ makes it full width */
+  width: 100%;        /* ✅ ensures it takes the whole row */
 }
+
 
 .option-button:hover {
   background-color: #cfcfcf;
@@ -153,3 +156,4 @@ button:hover {
   transition: width 0.3s ease-in-out;
   border-radius: 20px;
 }
+
