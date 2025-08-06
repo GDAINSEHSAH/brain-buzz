@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Brain Buzz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Start Screen -->
+  <div class="start-screen" id="start-screen">
+    <h1>🧠 Brain Buzz</h1>
+    <label for="difficulty">Select Difficulty:</label>
+    <select id="difficulty">
+      <option value="easy">Easy</option>
+      <option value="medium">Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+    <button onclick="startGame()">Start Quiz</button>
+  </div>
+
+  <!-- Quiz Screen -->
+  <div class="quiz-screen" id="quiz-screen" style="display: none;">
+    
+
+    <h2 id="question-text"></h2>
+    <div id="options"></div>
+    <p id="question-count"></p>
+    <p id="timer" style="font-weight:bold; font-size: 18px; margin-top: 10px;">⏳ Time Left: 05:00</p>
+
+    <button onclick="goToHome()">❌ Quit Game</button>
+
+  </div>
+
+  <!-- Result Screen -->
+  <div class="result-screen" id="result-screen" style="display: none;">
+    <h2 id="final-score-text"></h2>
+    <button onclick="restartGame()">🔁 Play Again</button>
+    <button onclick="goToHome()">🏠 Change Level</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
